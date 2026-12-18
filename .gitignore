@@ -1,0 +1,34 @@
+# Environnements Python et caches des outils
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+
+# Configuration locale et secrets
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Poids Hugging Face et images PlantVillage téléchargés par les notebooks
+/TPs/cache_demo/
+/TPs/tomates_tp2/*
+!/TPs/tomates_tp2/selection600.json
+
+# Historique MLflow et exports régénérés par le TP final
+mlruns/
+mlartifacts/
+mlflow.db*
+tp_final.db*
+/TPs/5_TP_Final/resultats/
+*.joblib
+*.safetensors
+*.zip
